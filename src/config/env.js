@@ -12,3 +12,4 @@ const esquema = z.object({
 });
 
 export const env = esquema.parse(process.env);
+// hola mundo
